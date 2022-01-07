@@ -5,7 +5,7 @@ So...
 
 Todo:
 
-1. Documenting our process and the different step
+1. Documenting our process and the differents steps
 
 2. Listing of requirements and dependencies 
 
