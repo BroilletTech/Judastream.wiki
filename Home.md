@@ -1,18 +1,36 @@
 Welcome to the Judastream wiki!
 
-There is not much for now
-So...
+Using portainer to deploy the different services.
 
-Todo:
+Countain  the following as of now:
 
-1. Documenting our process and the differents steps
+-radarr
+-sonarr
+-lidarr
+-jackett
+-omby
+-emby
+-organizr
+-bazarr
+-qbittorrent
+-requestrr (not configured)
 
-2. Listing of requirements and dependencies 
+todo
 
-3. Probably a trello
+stress testing
+profile for streaming depending on the bandwith and the client
+add MariaDB
+Ngninx
+go server
+reverse proxy for accessing organizr
+SQL database via mariaDB for log and credential
+domain name aquisition
 
-4. Fork of different API if needed
+mid to long term 
+-better storage
+-ZFS Pool
+-load balencing betwen 2 server on different location
+-user friendly web page
+-mobile friendly interface
 
-5. ?
 
-6. It just work!
